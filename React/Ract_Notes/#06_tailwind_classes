@@ -1,0 +1,176 @@
+In react how to use css inside html tag
+In React, if you want to use CSS inside an HTML tag (like inline styling), you use a JavaScript object passed to the `style` prop.
+
+ ✅ Syntax: React Inline Style
+
+```jsx
+<tag style={{ key: "value", ... }}></tag>
+```
+
+---
+
+ 🔥 Example: Inline CSS in React
+
+```jsx
+import React from 'react';
+
+function App() {
+  return (
+    <div>
+      <h1 style={{ color: 'blue', fontSize: '24px' }}>
+        Hello, React with inline CSS!
+      </h1>
+    </div>
+  );
+}
+
+export default App;
+```
+
+---
+
+ 🚫 Key Differences from HTML
+
+1. Style values are in a JavaScript object.
+2. CSS property names use camelCase, not kebab-case:
+
+   * ✅ `backgroundColor`
+   * ❌ `background-color`
+3. Values must be strings (if not numbers):
+
+   * `'20px'`, not just `20px`
+
+---
+
+ 💡 Tip: Dynamic Styling
+
+You can create a style object and use it dynamically:
+
+```jsx
+const headingStyle = {
+  color: 'green',
+  textAlign: 'center',
+};
+
+function App() {
+  return <h1 style={headingStyle}>Styled with an object</h1>;
+}
+```
+Here's a quick-reference cheat sheet of common Tailwind CSS classes for beginners, grouped by category:
+
+---
+
+# 🧩 Common Tailwind CSS Classes for Beginners
+
+---
+
+## 🎨 Colors
+
+| Type         | Example Class                 |
+| ------------ | ----------------------------- |
+| Background   | `bg-blue-500`, `bg-red-100`   |
+| Text Color   | `text-white`, `text-gray-800` |
+| Border Color | `border-gray-300`             |
+| Hover State  | `hover:bg-blue-600`           |
+
+---
+
+## 📐 Spacing (Margin & Padding)
+
+| Type    | Examples                              |
+| ------- | ------------------------------------- |
+| Padding | `p-4`, `px-2`, `py-1`, `pt-5`, `pb-3` |
+| Margin  | `m-4`, `mt-2`, `mb-6`, `mx-auto`      |
+
+* `p` = padding (all sides)
+* `px` = horizontal (left + right)
+* `py` = vertical (top + bottom)
+* `m`, `mt`, `mb`, etc. = margin
+
+---
+
+## 🧍 Layout (Flex & Grid)
+
+| Purpose   | Class                                               |
+| --------- | --------------------------------------------------- |
+| Flexbox   | `flex`, `inline-flex`                               |
+| Direction | `flex-row`, `flex-col`                              |
+| Alignment | `items-center`, `justify-center`, `justify-between` |
+| Gap       | `gap-4`, `gap-x-2`, `gap-y-6`                       |
+
+---
+
+## 🔠 Typography
+
+| Type        | Class                                       |
+| ----------- | ------------------------------------------- |
+| Font Size   | `text-sm`, `text-lg`, `text-xl`, `text-2xl` |
+| Font Weight | `font-normal`, `font-semibold`, `font-bold` |
+| Text Align  | `text-left`, `text-center`, `text-right`    |
+| Line Height | `leading-tight`, `leading-loose`            |
+
+---
+
+## 🔳 Borders & Radius
+
+| Type            | Class                                   |
+| --------------- | --------------------------------------- |
+| Border          | `border`, `border-2`, `border-b`        |
+| Border Color    | `border-gray-300`                       |
+| Rounded Corners | `rounded`, `rounded-lg`, `rounded-full` |
+
+---
+
+## 🌟 Shadows
+
+| Type        | Class       |
+| ----------- | ----------- |
+| Small       | `shadow-sm` |
+| Default     | `shadow`    |
+| Medium      | `shadow-md` |
+| Large       | `shadow-lg` |
+| Extra large | `shadow-xl` |
+
+---
+
+## 📏 Width & Height
+
+| Type      | Class Examples               |
+| --------- | ---------------------------- |
+| Width     | `w-full`, `w-1/2`, `w-64`    |
+| Max Width | `max-w-xs`, `max-w-md`       |
+| Height    | `h-10`, `h-screen`, `h-full` |
+
+---
+
+## 🎯 Buttons (Useful Combos)
+
+```jsx
+<button className="bg-blue-500 hover:bg-blue-600 text-white px-4 py-2 rounded">
+  Click Me
+</button>
+```
+
+---
+
+## 🧠 Tips
+
+* Tailwind classes follow a pattern: `property-value`
+* You can combine multiple utility classes
+* Use mobile-first responsive prefixes:
+  `sm:`, `md:`, `lg:`, `xl:`, `2xl:`
+
+ Example:
+
+```jsx
+<div className="p-4 md:p-8 lg:p-12">
+  Responsive Padding
+</div>
+```
+
+---
+
+## 📎 Want a Printable PDF or Cheat Sheet?
+
+I can generate a PDF or share an image version for easy reference. Just let me know!
+

@@ -1,0 +1,34 @@
+React cannot direcly update the values on the UI. If we update any value it will update in cosole but on UI it will not direcly update. 
+For that we use Hooks. react is reactive on variables. if we click on one button changes will reflct everywhere
+
+# Syntax :
+const [state, setState] = useState(initialValue);
+
+useState is a React Hook that lets your component store and update data (called state) that can change over time.
+Think of state as a variable that lives inside your component, and when it changes, your component automatically re-renders to reflect the change.
+
+ let [counter, setCounter] = useState("default value");
+ - default value can be anything number, String, boolean, emptyString, emptyArray, emptyObject
+ - useState return a array
+ - at 0th index it returns a value it can be anything number, value, boolean, String, Array
+ - at 1st index it returns a function. here setCounter is a function 
+ - array elements name can be anything.
+
+🔍 What setCounter Really Is
+setCounter is not a regular function you define — it’s a state updater function returned by the useState hook in React.
+
+# When you call:
+setCounter(counter - 1);
+You are calling a function — just like calling alert("Hi") or console.log("Hello").
+That means: “Hey React, update counter to 14.”
+This is not a function definition — you're invoking the function setCounter and passing in a value, not a function.
+
+
+
+ # check hooks in react library ReactHooks.js online
+
+ # Hydration :
+ - when a webpage is loading first buttons, pictures, banners,etc. comes but they are static (buttons are not clickable) later javascript come all become responsive this process is called hydration.
+
+# reconciliation :
+- The algorithm react use to differentiate one tree with another tree to determine which parts need to be changed

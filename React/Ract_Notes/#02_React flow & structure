@@ -1,0 +1,20 @@
+# <> </>   this is called as fragment
+
+
+# This is a Component : Chai.jsx
+function Chai(){
+    return (
+        <h1>Hello world</h1>
+    )
+}
+export default Chai
+
+# Rules : 
+- File name first name should be in capital
+- Function first name should be in capital
+- in export also the function name should be capital
+
+# working :
+- dependencies --> "react"  & "react-dom" which provies methods to inject script inside html.
+- react creates its own dom called virtual dom
+- this render the root element of html

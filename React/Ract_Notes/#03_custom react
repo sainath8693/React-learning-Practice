@@ -1,0 +1,42 @@
+git folder name 01vitereact
+=============================
+In this tutorial we learned when we render the JSX how it works exactly behind the scene.
+We have created our own react library
+
+# <App />
+- This is actually a function which we call in rendor method.
+- eg: 
+createRoot(document.getElementById('root')).render(
+  <StrictMode>
+  <App />       // App()
+  </StrictMode>,
+)
+
+- we can directly call the function also but it is not a standard. we must call JSX
+- 
+
+# How actually react knows what we want to create like, tagName, attribute, value, etc.
+syntax : 
+const reactElement = React.createElement(
+    tagname,
+    {attributes in key: "value" pair },
+    'Tag content',
+    anotherElement  // another function or jsx
+)
+
+const reactElement = React.createElement(
+    'a',
+    {href: 'https://google.com',target: '_blank' },
+    'click me to visit google',
+    anotherElement
+)
+
+# if we want to use any variable value directly in JSX we use { } brackets we can also called this as expression or evaluate expression
+eg:  const username = "chai aur code"
+    function(){
+            return(
+         <h1>chai aur react {username}</h1>
+         )
+    }
+
+# bable do insertion work in react

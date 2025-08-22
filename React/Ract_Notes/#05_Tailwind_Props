@@ -1,0 +1,32 @@
+let  myobj = {
+    name : "Deepak",
+    age : 21
+  }
+
+#react props: 
+<Card user="sagar" anotherObj={myobj}/>
+
+we can't directly pass objects or array in JSX we should use { }
+
+# not allowed : 
+<Card user="sagar" anotherObj=myobj />
+<Card user="sagar" anotherObj=[1,2,3,4]/>
+<Card user="sagar" anotherObj={name:"sagar", age:21}/>
+
+- props is a object
+- it is keyword
+
+# component :
+function Card (props){
+    console.log(props)
+}
+
+- To get the values from the props use props.name, props.age
+- But for multiple values it is not a good practice instead we use destructuring i.e { user, anotherObj}
+- To get the data from "anotherObj" we use destructuring i.e. 
+  const{name , age } = anotherObj
+        console.log("Username : ", username);
+        console.log("Name: "+name);
+        console.log("Age: "+age);
+
+-     

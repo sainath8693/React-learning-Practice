@@ -1,0 +1,170 @@
+ document.getElementById("heading");
+<h2 class=​"bgm" id=​"heading">​Lorem ipsum dolor sit.​</h2>​
+
+document.getElementsByClassName("bgm");
+HTMLCollection [h2#heading.bgm, heading: h2#heading.bgm]
+
+document.getElementById("heading").id;
+'heading'
+
+document.getElementById("heading").className;
+'bgm'
+
+document.getElementsByClassName("bgm").className;
+undefined
+
+document.getElementById("heading").getAttribute("id");
+'heading'
+
+document.getElementById("heading").getAttribute("class");
+'bgm'
+
+document.getElementById("heading").setAttribute("id", "title");
+undefined
+
+document.getElementById("heading").setAttribute("class", "chai");
+
+=============== Styling ======================
+document.getElementById("heading");
+<h2 class=​"bgm" id=​"heading">​Lorem ipsum dolor sit.​</h2>​
+const myHeading = document.getElementById("heading");
+undefined
+myHeading.style.backgroundColor = 'green';
+'green'
+myHeading.style.padding = "10px"
+'10px'
+myHeading.style.borderRadius = "15px";
+'15px'
+
+=============== Get content ======================
+
+const a = document.getElementById('heading');
+undefined
+a
+<h2 class=​"bgm" id=​"heading">​Lorem ipsum dolor sit.​</h2>​
+
+a.textContent;
+'Lorem ipsum dolor sit.'
+
+a.innerText;
+'Lorem ipsum dolor sit.'
+# hidden text will not be visible in innerText
+
+a.innerHTML;
+'Lorem ipsum dolor sit.'
+# we will get internal tags in HTML Format
+
+===============  querySelector  ======================
+
+document.querySelector('input');
+<input type=​"password" name id>​
+
+document.querySelector('input[type="password"]');
+<input type=​"password" name id>​
+
+document.querySelector(#id);
+﻿﻿﻿﻿<h2 class="bgm" id="heading">Lorem ipsum dolor sit.</h2>
+
+document.querySelector(".class");
+<h2 class="bgm" id="heading">Lorem ipsum dolor sit.</h2>
+
+a.querySelector('li');
+<li class=​"list-item">​…​</li>​::marker​"one"</li>​
+
+const myli = a.querySelector('li');
+undefined
+
+myli.style.backgroundColor = 'green';
+'green'
+*************************************************
+const myul = document.querySelector('ul')
+undefined
+
+myul
+<ul>​…​</ul>​
+
+myul.querySelectorAll('li')
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+
+myli = myul.querySelectorAll('li')
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+
+myli.forEach((x)=>(x.style.backgroundColor = 'red'))
+undefined
+
+
+==============   getElementsByClassName   ==============
+
+document.getElementsByClassName('form-label')
+
+
+
+HTMLCollection(30) [label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label, label.form-label]0: label.form-label1: label.form-label2: label.form-label3: label.form-label4: label.form-label5: label.form-label6: label.form-label7: label.form-label8: label.form-label9: label.form-label10: label.form-label11: label.form-label12: label.form-label13: label.form-label14: label.form-label15: label.form-label16: label.form-label17: label.form-label18: label.form-label19: label.form-label20: label.form-label21: label.form-label22: label.form-label23: label.form-label24: label.form-label25: label.form-label26: label.form-label27: label.form-label28: label.form-label29: label.form-labellength: 30[[Prototype]]: HTMLCollection
+const myhtmlCollection = document.getElementsByClassName('form-label')
+undefined
+
+===============  querySelectorAll  ======================
+* return Nodelist
+* nodelist looks  similar to array but we can not treat it as Array
+* we can convert this into Array
+
+document.querySelectorAll('li');
+NodeList(4) [li.list-item, li.list-item, li.list-item, li.list-item]
+const li = document.querySelectorAll('li');
+undefined
+li.forEach(function (x){}
+    
+)
+undefined
+li.forEach(function (x){
+    console.log(x);
+}
+    
+)
+VM3818:2 <li class=​"list-item">​…​</li>​
+VM3818:2 <li class=​"list-item">​…​</li>​
+VM3818:2 <li class=​"list-item">​…​</li>​
+VM3818:2 <li class=​"list-item">​…​</li>​
+undefined
+li.forEach(function (x){
+    x.style.backgroundColor = "green";
+}
+    
+)
+undefined
+
+
+==========================
+
+const myhtmlCollection = document.getElementsByClassName('form-label')
+undefined
+myhtmlCollection[1].innerText
+'First Name: *'
+
+const myhtmlCollection = document.getElementsByClassName('form-label')
+undefined
+myhtmlCollection[1].innerText
+'First Name: *'
+myhtmlCollection[1].innerText = 'sagar'
+'sagar'
+myhtmlCollection[1].style.color = 'red'
+'red'
+myhtmlCollection[1].innerText = 'mumbai'
+'mumbai'
+myhtmlCollection[1].style = 'red';
+'red'
+myhtmlCollection[1].style.color = 'red'
+'red'
+myhtmlCollection[1].style.backgroundColor='red';
+'red'
+myhtmlCollection[1].style.color='white';
+'white'
+myhtmlCollection[1].style.padding='20px';
+'20px'
+
+
+
+
+
+
+
