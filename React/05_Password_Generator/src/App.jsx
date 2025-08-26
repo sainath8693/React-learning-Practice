@@ -1,4 +1,4 @@
-import { useState, useCallback, useEffect, useRef} from 'react'
+import { useState, useCallback, useEffect, useRef } from 'react'
 import './App.css'
 
 function App() {
@@ -7,7 +7,7 @@ function App() {
   const [isSpecialCharAllowed, setSpecialChar] = useState(false)
   const [password, setPassword] = useState("")
 
-//useRef hook
+  //useRef hook
   const passwordRef = useRef();
 
   const passwordGenerator = useCallback(() => {
@@ -27,22 +27,22 @@ function App() {
   }, [length, isNumAllowed, isSpecialCharAllowed, password])
 
 
-  const copyPasswordToClipboard = useCallback(()=>{
+  const copyPasswordToClipboard = useCallback(() => {
     passwordRef.current?.select();
-    passwordRef.current?.setSelectionRange(0 ,20);
+    passwordRef.current?.setSelectionRange(0, 20);
     window.navigator.clipboard.writeText(password);
-  },[password])
+  }, [password])
 
-  useEffect(()=>{
+  useEffect(() => {
     passwordGenerator()
   }
-  ,[length,isNumAllowed,isSpecialCharAllowed])
+    , [length, isNumAllowed, isSpecialCharAllowed])
 
   return (
     <>
       <div className='w-full max-w-md mx-auto shadow-md rounded-lg px-4 py-3 my-8 bg-gray-800 text-orange-500'>
         <h1 className='text-white text-center my-3'>Password generator</h1>
-    
+
         <div className="flex shadow rounded-lg overflow-hidden mb-4">
           <input type="text"
             className="outline-none w-full py-1 px-3"
@@ -78,7 +78,7 @@ function App() {
             <label htmlFor="Numcheckbox">Number</label>
           </div>
 
-            <div className="flex items-center gap-x-1">
+          <div className="flex items-center gap-x-1">
             <input type="checkbox"
               defaultChecked={isSpecialCharAllowed}
               id="charInput"
@@ -88,8 +88,6 @@ function App() {
             />
             <label htmlFor="Numcheckbox">Special Character</label>
           </div>
- 
-
         </div>
       </div>
     </>
