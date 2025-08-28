@@ -1,0 +1,35 @@
+rfce => shortcut to create a component
+
+- in react we use <Link > tag instead of <a> tag because a tag reload the page to avoid that we use <Link> tag it will not refresh the page.
+- in Link tag we use to="" or to={} instead of href inside Link tag
+
+# Outlet: 
+- we use Outlet to provide dynamic element inside the component.
+
+# RouterProvider :
+<RouterProvider router={router} />
+- RouterProvider is always take a props inside it.at least one prop is mandatory inside RouterProvider.
+
+# router: 
+- There are two ways to create routers
+- How to create router
+
+# const route =  createBrowserRouter([{}])
+- createBrowserRouter this method takes array [] as an input inside that array we pass object.
+- Object keys: 
+* path - path of the Link (if we want to exact match we use "exact path")
+* element - jsx element which we want to route/show when user click on the Link
+* children - if the component has further childrens
+
+# createRoutesFromElements
+- it is used when we create routes by using <Route/> tag
+- inside route tag we pass "Props"
+
+# how to take dynamic values which are passed through url like id, name, etc.
+- user.jsx
+- import { useParams } from 'react-router-dom'
+- const {userid} = useParams()
+- <div className='bg-gray-600 p-4 text-white text-3xl'>User : {userid}</div>
+
+# useLoader hook 
+- how to use const data = useLoader();
