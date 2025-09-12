@@ -1,3 +1,4 @@
+npm install 'react-router-dom'
 rfce => shortcut to create a component
 
 - in react we use <Link > tag instead of <a> tag because a tag reload the page to avoid that we use <Link> tag it will not refresh the page.
@@ -13,6 +14,14 @@ rfce => shortcut to create a component
 # router: 
 - There are two ways to create routers
 - How to create router
+
+## 1st way
+const route = createBrowserRouter([{path:"" ,element:{<Layout/>}, children[ {},{} ]} ,{}, {}])
+
+## 2nd way
+const route = createBrowserRouter(createRoutesFromElements(<Route path:"/" element:{<Layout/>}>
+                                        <Route path="" element={<Home/>}/>
+</Route>))
 
 # const route =  createBrowserRouter([{}])
 - createBrowserRouter this method takes array [] as an input inside that array we pass object.
@@ -33,3 +42,6 @@ rfce => shortcut to create a component
 
 # useLoader hook 
 - how to use const data = useLoader();
+loader={githubInfoLoader}
+
+ <RouterProvider router={router} />

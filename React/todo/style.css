@@ -1,0 +1,48 @@
+body {
+  padding: 0;
+  margin: 0;
+  background-color: cadetblue;
+  box-sizing: border-box;
+}
+.outer {
+  border: 3px solid green;
+  width: 30%;
+  height: 500px;
+  margin: auto;
+  text-align: center;
+  margin-top: 30px;
+  overflow: auto;
+  background-color: bisque;
+}
+#taskinput {
+  padding: 8px;
+  width: 70%;
+  border-radius: 100px;
+  font-size: medium;
+  border: none;
+}
+button {
+  background-color: dodgerblue;
+  padding: 10px;
+  width: 15%;
+  border-radius: 50px;
+  border: none;
+}
+.div2 {
+  margin-top: 30px;
+}
+ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+li {
+  border: 2px solid orangered;
+  border-radius: 100px;
+  width: 70%;
+  margin: auto;
+  padding: 8px;
+  text-align: left;
+  margin-left: 30px;
+  margin-bottom: 10px;
+}

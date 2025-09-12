@@ -1,4 +1,4 @@
-React cannot direcly update the values on the UI. If we update any value it will update in cosole but on UI it will not direcly update. 
+React cannot direcly update the values on the UI. If we update any value it will update in console but on UI it will not direcly update. 
 For that we use Hooks. react is reactive on variables. if we click on one button changes will reflct everywhere
 
 # Syntax :

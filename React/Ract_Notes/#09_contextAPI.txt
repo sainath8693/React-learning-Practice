@@ -1,0 +1,13 @@
+- context is a centralized place where we store the data and can access the data anywhere.
+- without context API we pass the data through "props" from parent to child component.
+- Even parent component don't require that data still we pass that data for component.
+- we use context to avoid unnecessory data flow from components.
+eg. div > outer div > upper div > Lower div
+                    > sidebar > component
+- here we want to pass the data to the component which is present is upper div > sidebar therefore we use context.
+
+# How to create context.
+
+# context porvider 
+
+# 

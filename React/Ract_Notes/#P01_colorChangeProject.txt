@@ -1,0 +1,30 @@
+import { useEffect, useState } from 'react'
+import './App.css'
+
+function App() {
+  
+  const [color, setColor] = useState('')
+  const changeColor = (col)=>{
+    setColor(col)
+  }
+  useEffect(()=>{
+    if(!color)
+    {
+      alert("Color Reset")
+    }
+  },[color])
+
+  return (
+    <> 
+      <h2>{color.toUpperCase()}</h2>    
+      <div id='outer' style={{width:'100px',height:'100px', border:'3px solid green', backgroundColor:color}}>Colour</div>
+      <button onClick={()=>changeColor('red')} style={{border:'2px solid black'}}>Red</button>
+      <button onClick={()=>changeColor('yellow')} style={{border:'2px solid black'}}>Yellow</button>
+      <button onClick={()=>changeColor('orange')} style={{border:'2px solid black'}}>Orange</button>
+      <button onClick={()=>changeColor('green')} style={{border:'2px solid black'}}>Green</button>
+      <button onClick={()=>changeColor('')} style={{border:'2px solid black'}}>Reset</button>
+    </>
+  )
+}
+
+export default App

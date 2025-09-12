@@ -39,8 +39,8 @@ function InputBox({
                     disabled={currencyDisable}
                 >
                     {currencyOptions.map((currency)=>{
-                        <option key={currency} value={currency}>
-                        {currency}
+                        <option key={currency} value={currency}>Amar
+                        {/* {currency.toUpperCase()} */}
                     </option>
 
                     })}

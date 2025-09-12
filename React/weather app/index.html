@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h3>weather app</h3>
+        <form action="#">
+            <input type="text" placeholder="Enter your city" id="city-name">
+            <button id="btn">Get weather</button>
+        </form>
+        <div class="weather-data">
+            <div class="icon">
+                <img src="https://openweathermap.org/img/wn/01d.png" alt="">
+            </div>
+            <div ><span class="temp">33</span>°C</div>
+            <div class="desc">haze</div>
+        </div>
+        <div class="details">
+            <div>feels like: <span id="feel"></span>°C</div>
+            <div>Humidity: <span id="humidity"></span>%</div>
+            <div>Wind speed: <span id="wind"></span> m/s</div>
+        </div>    
+    </div>
+    <script src="./script.js"></script>
+</body>
+</html>

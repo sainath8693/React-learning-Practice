@@ -1,0 +1,26 @@
+- Redux , React-Redux, Redux tookit
+- it is used for state management
+
+- simple meaning : it is like a global variable from where components can access the data. without context we were pass the props through various conponents unneccesarry. 
+- we need to wrap the components inside the context so that the componentes can access the data. 
+- when we wrap the components inside the context it will become the provider. 
+eg. 
+<UserContext>
+<Login />
+<Card >
+             <Data/> 
+<Card />
+</UserContext>
+
+- Context is a provider
+- first create a context then create a provider. 
+
+# how to create a context:
+const UserContext = React.createContext();
+export default UserContext;
+
+# how to create a provider - wrap the components inside context.
+<UserContext>
+<Login>
+<Profile>
+</UserContext>

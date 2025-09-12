@@ -30,9 +30,6 @@ function App() {
 return (
         <div
             className="w-full h-screen flex flex-wrap justify-center items-center bg-cover bg-no-repeat"
-            style={{
-                backgroundImage: url('https://www.pexels.com/photo/numbers-on-monitor-534216/'),
-            }}
         >
             <div className="w-full">
                 <div className="w-full max-w-md mx-auto border border-gray-60 rounded-lg p-5 backdrop-blur-sm bg-white/30">
@@ -47,8 +44,8 @@ return (
                                 label="From"
                                 amount={amount}
                                 currencyOptions={options}
+                                onAmountChange={(val) => setAmount(val)}
                                 onCurrencyChange={(currency)=>setAmount(amount)}
-                                selectCurrency={from}
                             />
                         </div>
                         <div className="relative w-full h-0.5">
@@ -66,7 +63,8 @@ return (
                                 amount={convertedAmount}
                                 currencyOptions={options}
                                 onCurrencyChange={(currency)=>setTo(currency)}
-                                selectCurrency={from}
+                                selectCurrency={to}
+                                currencyDisable={false}
                                 amountDisable
                             />
                         </div>
